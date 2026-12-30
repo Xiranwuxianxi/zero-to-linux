@@ -228,7 +228,7 @@ void syscall_init(void);
 void user_demo(void);
 bool user_ok(const void *p, size_t n, bool write);  /* 用户传来的地址能不能用 */
 int  copy_str_from_user(char *dst, const char *src, size_t n);
-void enter_user(u64 ip, u64 sp) __attribute__((noreturn));
+void return_to_user(struct pt_regs *regs) __attribute__((noreturn));
 
 /* ========== 第 14 课：文件系统 ========== */
 #define S_IFMT  0170000

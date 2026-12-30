@@ -1,0 +1,4 @@
+NAME="My Linux"
+ID=mylinux
+VERSION_ID=1.0
+PRETTY_NAME="My Linux 1.0"

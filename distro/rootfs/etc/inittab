@@ -1,0 +1,6 @@
+# BusyBox init 的配置。格式：终端::什么时候:运行什么
+::sysinit:/etc/init.d/rcS
+ttyS0::respawn:-/bin/sh
+tty1::askfirst:-/bin/sh
+::ctrlaltdel:/bin/reboot
+::shutdown:/bin/umount -a -r

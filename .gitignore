@@ -1,0 +1,7 @@
+minilinux/build/
+mykernel/build/
+lessons/build/
+__pycache__/
+*.o
+*.ko
+*.vmdk

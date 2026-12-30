@@ -53,7 +53,7 @@ run: all
 	$(QEMU)
 
 test: all
-	python3 test.py $(LESSON) $(QEMU)
+	python3 qemu_test.py $(LESSON) $(QEMU)
 
 clean:
 	rm -rf build

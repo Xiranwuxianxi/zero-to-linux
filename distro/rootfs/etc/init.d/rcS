@@ -1,0 +1,23 @@
+#!/bin/sh
+# 开机时运行一次：挂载虚拟文件系统，设置主机名，启动网络和服务。
+export PATH=/bin:/sbin:/usr/bin:/usr/sbin
+
+mount -t proc  proc /proc
+mount -t sysfs sys  /sys
+grep -q " /dev " /proc/mounts || mount -t devtmpfs dev /dev
+mkdir -p /dev/pts
+mount -t devpts devpts /dev/pts
+mount -t tmpfs tmpfs /tmp
+mount -t tmpfs tmpfs /run
+
+hostname -F /etc/hostname
+
+ip link set lo up
+if [ -e /sys/class/net/eth0 ]; then
+    ip link set eth0 up
+    udhcpc -i eth0 -s /etc/udhcpc.sh -q -n -t 5 >/dev/null 2>&1 || echo "网络：没有拿到地址"
+fi
+
+echo
+echo "欢迎来到 $(. /etc/os-release; echo "$PRETTY_NAME")"
+echo "内核 $(uname -r)，开机用时 $(cut -d' ' -f1 /proc/uptime) 秒"
