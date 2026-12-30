@@ -13,6 +13,12 @@ flowchart LR
 
 **shell** 就是一个循环：显示提示符 → 读一行 → 启动对应的程序 → 等它结束 → 再来。它本身也是普通程序，第 15 课会逐行讲怎么写一个。
 
+<p align="center">
+<img src="../images/02-vt100.jpg" width="420" alt="DEC VT100 终端"><br>
+<sub>VT100，1978 年的真实"终端"：只有屏幕和键盘，计算机在别处。今天的终端窗口就是在模拟它，连控制光标和颜色的代码也沿用至今。<br>照片：Jason Scott，<a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>，<a href="https://commons.wikimedia.org/wiki/File:DEC_VT100_terminal.jpg">来源</a></sub>
+</p>
+
+
 ## 2. 一条命令的样子
 
 ```bash

@@ -29,6 +29,12 @@ root@mylinux:~ #
 
 这是一个完整的系统：`ls`、`vi`、`ps`、`top`、`ping`、`wget` 都能用。而它的压缩包只有 1.2 MB。
 
+<p align="center">
+<img src="../images/18-shell.png" width="640" alt="在自己的系统里执行命令"><br>
+<sub>在我们自己组装的系统里执行命令（运行截图，启动参数同上一课的截图）。给了它 256 MB 内存，<code>free</code> 显示已用不到 5 MB。中间插进来的一行，是内核恰好在这时打印的消息。</sub>
+</p>
+
+
 ## 3. BusyBox：一个文件，几百个命令
 
 普通发行版里，`ls`、`cat`、`cp` 是几百个独立的文件。BusyBox 把它们合成了一个程序：
@@ -40,6 +46,12 @@ ls -l /bin/ls               # /bin/ls -> busybox，只是个链接
 它启动时看自己是用什么名字被叫起来的（`argv[0]`），叫 `ls` 就表现成 `ls`。路由器、摄像头里的 Linux 大多用它。
 
 我们用的是 Debian 编译好的静态版本，来自课程镜像。
+
+<p align="center">
+<img src="../images/18-router.jpg" width="420" alt="Linksys WRT54GL 路由器"><br>
+<sub>Linksys WRT54GL 家用路由器，内部运行的就是 Linux。这类设备存储空间很小，正是 BusyBox 的用武之地。<br>照片：Vidarlo，<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>，<a href="https://commons.wikimedia.org/wiki/File:Linksys_WRT54G.jpg">来源</a></sub>
+</p>
+
 
 ## 4. 目录为什么这样分
 

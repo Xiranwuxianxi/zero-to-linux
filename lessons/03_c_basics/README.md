@@ -3,6 +3,12 @@
 Linux 内核绝大部分是用 C 写的。这一课从零开始，讲到能看懂普通的 C 代码；下一课讲内核里特有的写法。
 没学过任何编程语言也可以看，但每段代码一定要自己敲一遍、运行一遍。
 
+<p align="center">
+<img src="../images/03-dennis-ritchie.jpg" width="260" alt="Dennis Ritchie"><br>
+<sub>C 语言的作者 Dennis Ritchie，摄于 2011 年。20 世纪 70 年代初，他在贝尔实验室设计了 C，并和 Ken Thompson 一起用它重写了 Unix。<br>照片：Denise Panyik-Dale，<a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>，<a href="https://commons.wikimedia.org/wiki/File:Dennis_Ritchie_2011.jpg">来源</a></sub>
+</p>
+
+
 ## 1. 先看图：代码怎么变成程序
 
 ```mermaid

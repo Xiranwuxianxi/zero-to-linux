@@ -20,6 +20,12 @@ CPU 一直在重复三个动作：从 `rip` 指的地方取一条指令 → 执�
 
 记住这一点：**一个程序的全部现场 = 寄存器的值 + 内存的内容**。只要把寄存器存下来，以后再放回去，程序就能从断开的地方继续，它自己毫无察觉。中断和进程切换全靠这一点。
 
+<p align="center">
+<img src="../images/05-cpu-die.jpg" width="480" alt="Intel 80486DX2 芯片内部"><br>
+<sub>打开封装的 Intel 80486DX2。中间是芯片本体，上面有一百多万个晶体管，寄存器和运算电路都在里面；四周的细线把它和外面的针脚连起来。<br>照片：Matt Britt，<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>，<a href="https://commons.wikimedia.org/wiki/File:80486dx2-large.jpg">来源</a></sub>
+</p>
+
+
 ## 2. 具体例子：看一段 C 变成什么
 
 ```bash

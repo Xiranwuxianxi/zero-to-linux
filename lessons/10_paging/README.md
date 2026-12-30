@@ -41,6 +41,12 @@ cd /course/minilinux && make run LESSON=10
 
 在中间加一层翻译，三个问题一起解决。翻译由 CPU 里的硬件（MMU）自动完成，内核只负责**填表**。
 
+<p align="center">
+<img src="../images/10-atlas.jpg" width="560" alt="曼彻斯特大学的 Atlas 计算机，1963 年"><br>
+<sub>曼彻斯特大学的 Atlas，摄于 1963 年 1 月。它最早实现了分页的虚拟内存，今天每台电脑和手机都在用同样的思路。<br>照片：Iain MacCallum，<a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a>，<a href="https://commons.wikimedia.org/wiki/File:University_of_Manchester_Atlas,_January_1963.JPG">来源</a></sub>
+</p>
+
+
 ## 4. 页表：四级目录
 
 最直接的想法是用一个大数组，下标是虚拟页号，内容是物理页号。但 48 位地址有 2 的 36 次方页，每个进程的表要 512GB，不可能。

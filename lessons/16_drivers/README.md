@@ -82,6 +82,12 @@ static void serial_irq(struct pt_regs *regs)
 
 **中断处理函数里绝对不能睡觉**，它借用的是别人的时间。所以拿不到就丢，不能等。
 
+<p align="center">
+<img src="../images/16-teletype.jpg" width="480" alt="Altair 8800 计算机和 Teletype Model 33 电传打字机"><br>
+<sub>右边是 Teletype Model 33 电传打字机：敲键盘发送字符，收到的字符打印在纸上。Linux 里终端叫 <code>tty</code>，就是 teletype 的缩写。左边是 1975 年的 Altair 8800 计算机。<br>照片：Tim Colegrove，<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>，<a href="https://commons.wikimedia.org/wiki/File:Altair_8800_and_Model_33_ASR_Teletype.jpg">来源</a></sub>
+</p>
+
+
 ## 6. /proc：不存在的文件
 
 `/proc/tasks` 不在任何地方，内容是**读的那一刻现场生成的**：

@@ -101,6 +101,12 @@ gcc -static -Wall -o rootfs/bin/myserver ../lessons/21_network/server.c
 ./3-make-rootfs.sh && ./run.sh rootfs
 ```
 
+<p align="center">
+<img src="../images/21-network-card.jpg" width="400" alt="以太网网卡"><br>
+<sub>一块老式以太网网卡。挡板上有两种接口：圆形的接同轴电缆，方形的就是今天常见的网线口。中间那片大芯片负责收发数据包，驱动程序打交道的对象就是它。<br>照片：Nixdorf，<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>，<a href="https://commons.wikimedia.org/wiki/File:Network_card.jpg">来源</a></sub>
+</p>
+
+
 ## 5. 跟着源码走：发送
 
 核心的数据结构是 [`struct sk_buff`](https://github.com/gregkh/linux/blob/5e357b17c0c27529e0b1b9f1cf9abac3050b4d6f/include/linux/skbuff.h#L887)，代表一个数据包。它预留了头部的空间，每一层只是把开头的指针往前挪一点，填上自己的头，**不用搬动数据**。

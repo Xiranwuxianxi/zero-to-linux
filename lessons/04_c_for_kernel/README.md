@@ -50,6 +50,12 @@ flowchart LR
 
 4096 是 2 的 12 次方，它的倍数低 12 位全是 0。先加 4095 保证不会变小，再把低 12 位清零。
 
+<p align="center">
+<img src="../images/04-core-memory.jpg" width="360" alt="32×32 的磁芯存储器"><br>
+<sub>看得见的"位"：早期的磁芯内存。32×32 个小磁环，每个磁环存 1 位，整块一共 1024 位，也就是 128 字节。<br>照片：Konstantin Lanzet，<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>，<a href="https://commons.wikimedia.org/wiki/File:KL_CoreMemory.jpg">来源</a></sub>
+</p>
+
+
 ## 3. 宏：编译之前的文字替换
 
 ```c

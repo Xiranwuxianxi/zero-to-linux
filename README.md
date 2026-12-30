@@ -6,6 +6,11 @@
 - **不存放内核源码**：讲到哪里，就用链接指到云端的那一行。只有第 17 课编译内核时才需要完整源码，它会下载到 Docker 卷，不进这个文件夹。
 - **不要求基础**：命令行、C 语言、汇编都从头讲。
 
+<p align="center">
+<img src="lessons/images/18-shell.png" width="640" alt="在自己的系统里执行命令"><br>
+<sub>学完之后：自己编译的内核，自己组装的系统（真实运行截图）</sub>
+</p>
+
 ## 开始
 
 安装并启动 [Docker Desktop](https://www.docker.com/products/docker-desktop/)，然后在这个文件夹里运行（Linux 和 Mac 用 `./course.sh`）：
@@ -88,3 +93,5 @@ check.sh      检查练习
 ```
 
 迷你内核为了好懂做了很多简化：只支持一个 CPU，没有信号、线程、权限和网络。它用来学习，不能当真正的系统使用。
+
+讲义里的照片来自维基共享资源，作者和许可证见[图片出处](lessons/images/README.md)。

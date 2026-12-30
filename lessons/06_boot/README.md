@@ -11,6 +11,12 @@ flowchart LR
 
 启动就是**接力**：每一棒只做必要的事，然后把 CPU 交给下一棒。
 
+<p align="center">
+<img src="../images/06-bios-chip.jpg" width="480" alt="从主板插座上取下的 BIOS 芯片"><br>
+<sub>从主板上拔下来的 BIOS 芯片。通电后 CPU 执行的第一批指令就存在这里，断电也不会丢。<br>照片：Tremaster，<a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>，<a href="https://commons.wikimedia.org/wiki/File:Bios_chip-2011-04-11.jpg">来源</a></sub>
+</p>
+
+
 ## 2. 具体例子：512 字节也能启动
 
 最老的规矩很简单：BIOS 把硬盘的第一个扇区（512 字节）读到地址 `0x7c00`，如果最后两个字节是 `0x55 0xAA`，就跳过去执行。

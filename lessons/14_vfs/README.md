@@ -95,6 +95,12 @@ ssize_t vfs_read(struct file *f, char *buf, size_t n)
 
 Linux 的 [`link_path_walk`](https://github.com/gregkh/linux/blob/5e357b17c0c27529e0b1b9f1cf9abac3050b4d6f/fs/namei.c#L2589) 也是这样一段段走，每段调用 [`walk_component`](https://github.com/gregkh/linux/blob/5e357b17c0c27529e0b1b9f1cf9abac3050b4d6f/fs/namei.c#L2276)。区别是每一段都先查缓存（[`lookup_fast`](https://github.com/gregkh/linux/blob/5e357b17c0c27529e0b1b9f1cf9abac3050b4d6f/fs/namei.c#L1854)），没有再去硬盘读，并且要处理权限、符号链接和挂载点。
 
+<p align="center">
+<img src="../images/14-hard-disk.jpg" width="420" alt="拆开的笔记本硬盘"><br>
+<sub>拆开的机械硬盘：数据在圆盘上，磁头悬在上方读写。硬盘只认识"第几块"，文件名、目录、权限，都是文件系统想出来的。<br>照片：Evan-Amos，<a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>，<a href="https://commons.wikimedia.org/wiki/File:Laptop-hard-drive-exposed.jpg">来源</a></sub>
+</p>
+
+
 ## 6. ramfs：最简单的文件系统
 
 内容直接放在内存里，关机就没了。读就是 `memcpy`，关键是维护位置：

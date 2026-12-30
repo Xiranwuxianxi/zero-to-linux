@@ -57,6 +57,12 @@ CPU 提供了权限级别：0 级（**内核态**）什么都能做，3 级（**
 
 我们的内核用了同样的编号。
 
+<p align="center">
+<img src="../images/13-opteron.jpg" width="440" alt="插在主板上的 AMD Opteron 处理器"><br>
+<sub>AMD Opteron。2003 年推出的这个系列，是最早的 x86-64 处理器。本课程使用的 64 位指令集，包括 64 位模式下用 <code>syscall</code> 进入内核的约定，就是 AMD 设计的。<br>照片：David Bauer，<a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a>，<a href="https://commons.wikimedia.org/wiki/File:AMD_Opteron_848_in_Socket_940-flickr_-_by-sa_-_debauer1988.jpg">来源</a></sub>
+</p>
+
+
 ## 5. 入口代码
 
 `syscall` 指令做的事很少：返回地址存进 `rcx`，标志存进 `r11`，切到内核态，跳到事先登记的地址。**它不换栈**，所以第一件事是换：

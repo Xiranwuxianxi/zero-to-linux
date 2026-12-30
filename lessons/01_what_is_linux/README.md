@@ -2,6 +2,12 @@
 
 这一课不写代码。目标有三个：看懂整张地图，装好环境，亲眼看到自己的内核启动。
 
+<p align="center">
+<img src="../images/01-linus-torvalds.jpg" width="300" alt="Linus Torvalds 在 2014 年的 LinuxCon 上"><br>
+<sub>Linux 的作者 Linus Torvalds，摄于 2014 年。1991 年他还是赫尔辛基大学的学生，出于兴趣开始写这个内核。<br>照片：Krd，<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>，<a href="https://commons.wikimedia.org/wiki/File:LinuxCon_Europe_Linus_Torvalds_03.jpg">来源</a></sub>
+</p>
+
+
 ## 1. 先看图
 
 ```mermaid
@@ -50,6 +56,12 @@ flowchart TB
 3. **不安全**：一个程序写错，整台机器就死机。于是有了**用户态和内核态**，把程序关进各自的房间。
 
 以后每一课都会先问"没有它会怎样"。记住麻烦是什么，框架为什么长这样就不难懂了。
+
+<p align="center">
+<img src="../images/01-frontier.jpg" width="560" alt="Frontier 超级计算机的机柜"><br>
+<sub>美国橡树岭国家实验室的超级计算机 Frontier，运行的是 Linux。从 2017 年底起，全球最快的 500 台超级计算机全部使用 Linux。<br>照片：OLCF at ORNL，<a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>，<a href="https://commons.wikimedia.org/wiki/File:Frontier_Supercomputer_(2).jpg">来源</a></sub>
+</p>
+
 
 ## 4. 本课程用的版本
 

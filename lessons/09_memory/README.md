@@ -15,6 +15,12 @@ flowchart TB
 
 伙伴系统是批发商，slab 是零售商。
 
+<p align="center">
+<img src="../images/09-ddr4.jpg" width="440" alt="两条 8GB 的 DDR4 内存"><br>
+<sub>两条 8 GB 的服务器内存。按 4 KB 一页来算，每条大约有 210 万页，内核要记住每一页归谁用。<br>照片：Dsimic，<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>，<a href="https://commons.wikimedia.org/wiki/File:Two_8_GB_DDR4-2133_ECC_1.2_V_RDIMMs.jpg">来源</a></sub>
+</p>
+
+
 ## 2. 具体例子
 
 ```bash

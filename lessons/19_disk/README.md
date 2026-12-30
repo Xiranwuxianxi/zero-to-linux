@@ -31,6 +31,12 @@ poweroff
 
 再次 `./run.sh disk`，然后 `cat /root/note`。
 
+<p align="center">
+<img src="../images/19-grub.png" width="640" alt="GRUB 启动菜单"><br>
+<sub>从我们做的硬盘启动时，QEMU 屏幕上的 GRUB 菜单（运行截图）。</sub>
+</p>
+
+
 ## 3. 启动接力，这次全程没有外援
 
 1. **BIOS** 读扇区 0，检查末尾的 `55 AA`，跳过去。和第 6 课的小实验一样。

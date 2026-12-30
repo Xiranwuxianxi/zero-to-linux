@@ -56,6 +56,12 @@ l->locked = 1;          /* 没人了，我占上 */
 
 `__ATOMIC_ACQUIRE` 是给编译器和 CPU 看的：不许把临界区里的操作挪到上锁之前。它们为了更快，会偷偷调整读写的顺序，平时没影响，多核共享时就会出错。
 
+<p align="center">
+<img src="../images/12-semaphore.jpg" width="300" alt="铁路上的臂板信号机"><br>
+<sub>铁路的臂板信号机，英文就叫 semaphore。一段轨道同时只能进一列火车，横臂挡住后来的。60 年代，Dijkstra 借用这个词，命名了编程里的"信号量"。<br>照片：Solomon203，<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>，<a href="https://commons.wikimedia.org/wiki/File:Railway_semaphore_signal_in_TRA_Xinwuri_Station_20131117.jpg">来源</a></sub>
+</p>
+
+
 ## 4. 两种锁
 
 | | 自旋锁 `spinlock` | 互斥锁 `mutex` |

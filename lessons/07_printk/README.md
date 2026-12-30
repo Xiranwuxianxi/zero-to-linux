@@ -27,6 +27,12 @@ kmain 的地址是 0xffffffff80106000
 
 最后一行的地址以 `0xffffffff8` 开头，说明上一课"把内核放到高处"成功了。
 
+<p align="center">
+<img src="../images/07-serial-port.jpg" width="400" alt="电脑背面的 9 针串口"><br>
+<sub>电脑背面的 9 针串口，标志是"10101"。数据一位接一位地送出去，所以叫"串"口。我们的内核就从这里（QEMU 模拟的）输出文字。<br>照片：Daniel beardsmore，公有领域，<a href="https://commons.wikimedia.org/wiki/File:Serial_interface_--_DE-9_socket.jpg">来源</a></sub>
+</p>
+
+
 ## 3. 下层：和串口芯片说话
 
 串口芯片（型号 8250/16550）占用 `0x3f8` 开始的 8 个端口。发送一个字符：

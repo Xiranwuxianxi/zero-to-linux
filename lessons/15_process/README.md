@@ -42,6 +42,12 @@ fork
   └ 子进程：打开 out.txt → dup2 让 1 号指向它 → execve("/bin/ls")
 ```
 
+<p align="center">
+<img src="../images/15-pdp7.jpg" width="480" alt="DEC PDP-7 小型机"><br>
+<sub>DEC PDP-7。1969 年，Ken Thompson 在同型号的机器上写出了最早的 Unix，<code>fork</code> 从那时起就有了。<br>照片：Toresbe，<a href="https://creativecommons.org/licenses/sa/1.0/">CC SA 1.0</a>，<a href="https://commons.wikimedia.org/wiki/File:Pdp7-oslo-2005.jpeg">来源</a></sub>
+</p>
+
+
 ## 4. fork：调用一次，返回两次
 
 ```c

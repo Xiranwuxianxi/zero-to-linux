@@ -27,6 +27,12 @@ pid 2 和 pid 3 抢 CPU 2 秒，b 的权重是 a 的两倍
 
 两个 worker 都是死循环，从不主动让出 CPU，结果却按 1:2 分到了时间。这一课就是解释怎么做到的。
 
+<p align="center">
+<img src="../images/11-ibm-7094.jpg" width="480" alt="IBM 7094 的操作台"><br>
+<sub>IBM 7094 的操作台。60 年代，麻省理工学院的分时系统 CTSS 就运行在这一系列机器上：CPU 轮流为每个人服务一小会儿，几十个人都觉得自己独占了整台机器。<br>照片：ArnoldReinhold，<a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>，<a href="https://commons.wikimedia.org/wiki/File:IBM_7094_console2.agr.JPG">来源</a></sub>
+</p>
+
+
 ## 3. 进程是什么
 
 **程序**是硬盘上的文件，**进程**是正在运行的程序。同一个程序可以有好几个进程。

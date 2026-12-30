@@ -155,6 +155,12 @@ SYSCALL_DEFINE2(mysum, long, a, long, b)
 
 所以永远在虚拟机里试验。
 
+<p align="center">
+<img src="../images/20-first-bug.jpg" width="480" alt="1947 年的值班日志，上面贴着一只飞蛾"><br>
+<sub>1947 年，哈佛 Mark II 计算机的值班日志。工作人员在继电器里找到一只飞蛾，把它贴在本子上，写道："第一个真正被找到的 bug"。<br>照片：美国海军水面作战中心，公有领域，<a href="https://commons.wikimedia.org/wiki/File:First_Computer_Bug,_1947.jpg">来源</a></sub>
+</p>
+
+
 ## 6. 课后练习
 
 1. 给 `hello` 模块加一个计数：每次读取时加 1，并显示在 `dmesg` 里。计数需要加锁吗？

@@ -113,6 +113,12 @@ trap_common:
 
 漏掉第三步，中断只来一次就再也不来了，这是经典 bug。
 
+<p align="center">
+<img src="../images/08-intel-8259a.jpg" width="440" alt="Intel 8259A 中断控制器芯片"><br>
+<sub>真实的 8259A，来自一台 PC XT。本课代码里写端口 <code>0x20</code>、<code>0xa0</code>，就是在和它说话。现在的电脑把它的功能集成进了别的芯片，但仍然兼容。<br>照片：Nixdorf，<a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>，<a href="https://commons.wikimedia.org/wiki/File:Intel_8259A_IRQ_chip.JPG">来源</a></sub>
+</p>
+
+
 ## 7. 时钟：系统的心跳
 
 ```c
